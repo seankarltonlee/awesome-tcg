@@ -142,6 +142,10 @@ This is a list of trading card game resources: official sites, rules, deck build
 ## Prices and marketplaces
 
 - [Cardlytics](https://cardlytics.app) - Daily price history for Pokemon, Magic, Yu-Gi-Oh, One Piece and Lorcana cards.
+- [DexCompare](https://dexcompare.io) - Pokemon sealed product prices (booster boxes, ETBs, bundles) compared across independent stores in several countries.
+- [MTG Compare](https://mtgcompare.app) - Magic: The Gathering sealed product prices (boosters, bundles, Commander decks) compared across independent stores.
+- [OP Compare](https://opcompare.app) - One Piece Card Game singles and sealed prices compared across stores, with price history.
+- [YGO Compare](https://ygocompare.com) - Yu-Gi-Oh! sealed product prices (boxes, tins, decks) compared across independent stores.
 - [TCGplayer](https://www.tcgplayer.com/) - Large US marketplace for singles and sealed product.
 - [TCGplayer API docs](https://docs.tcgplayer.com/) - Documentation for the TCGplayer developer API.
 - [CardTrader](https://www.cardtrader.com) - European marketplace with a seller network.
